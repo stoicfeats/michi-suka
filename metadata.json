@@ -1,0 +1,8 @@
+{
+  "name": "MICHI (道) — AI Engineer Dojo",
+  "description": "Interactive Japanese editorial AI Engineer learning roadmap, mastery tracker, AI Sensei tutor, course generator, hands-on projects dojo, mock interviews, and Menkyo Kaiden certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
